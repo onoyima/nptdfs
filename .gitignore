@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Output directories
+*.next/
+/.next/
+out/
+dist/
+build/
+nptf/
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+*.log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: pm2 logs
+pids
+*.pid
+
+# Optional: Local development
+.cache/
+.parcel-cache/
+
+# Turbo / Nx
+turbo/
+nx-cache/
+
+# Typescript
+*.tsbuildinfo
+
+
+
+# public/assets/images/
+public/assets/vendors/
+public/assets/videos/
+public/assets/css/
+  
+# Misc
+*.swp
+*.temp
